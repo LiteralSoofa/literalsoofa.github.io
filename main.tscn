@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://uoejjqw7q8aa" path="res://assets/icons/godot-asset-store.png" id="5_lquwl"]
 [ext_resource type="Texture2D" uid="uid://drhv8sm38m4ts" path="res://assets/icons/github.png" id="6_7mycd"]
 [ext_resource type="Texture2D" uid="uid://cw8e3mekj7x67" path="res://assets/icons/mail.png" id="7_272bh"]
+[ext_resource type="Texture2D" uid="uid://nf6hiftmfq2x" path="res://assets/icons/itchio.png" id="7_efxa6"]
 [ext_resource type="Texture2D" uid="uid://bjev7h63hwk0l" path="res://assets/icons/discord.png" id="8_5vw27"]
 
 [sub_resource type="Gradient" id="Gradient_0xm2m"]
@@ -231,7 +232,7 @@ horizontal_alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.3529412, 0.3529412, 0.3529412, 1)
 theme_override_font_sizes/font_size = 16
-text = "A work in progress small cargo sorting game developing in Unity Engine."
+text = "An  incremental idle game, where you manage workers to clean an overfilled cargo hub."
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -240,6 +241,19 @@ modulate = Color(0, 0, 0, 1)
 layout_mode = 2
 size_flags_vertical = 10
 alignment = 1
+
+[node name="LinkButton" type="LinkButton" parent="ScrollContainer/VBoxContainer/HBoxContainer2/ScrollContainer2/HBoxContainer/ProjectCard2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=295398566]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+uri = "https://literalsoofa.itch.io/little-logistics?secret=uttCrSzcj0j76vKALROnzM30ZeI"
+
+[node name="TextureRect" type="TextureRect" parent="ScrollContainer/VBoxContainer/HBoxContainer2/ScrollContainer2/HBoxContainer/ProjectCard2/MarginContainer/VBoxContainer/HBoxContainer/LinkButton" unique_id=1947552663]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("7_efxa6")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="ProjectCard3" type="PanelContainer" parent="ScrollContainer/VBoxContainer/HBoxContainer2/ScrollContainer2/HBoxContainer" unique_id=1332476877]
 custom_minimum_size = Vector2(320, 200)
